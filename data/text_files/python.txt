@@ -1,0 +1,4 @@
+this is one of the python file 
+    cant = "i cant code"
+    print(cant)
+    
